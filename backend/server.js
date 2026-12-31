@@ -1372,6 +1372,6 @@ app.get("/api/doctor-profile", verifyToken, async (req, res) => {
 // Start backend
 const PORT = process.env.PORT || 5000;
 
-app.listen(PORT, () => {
-  console.log(`MediCare backend running on http://localhost:${PORT}`);
+app.listen(PORT, "0.0.0.0", () => {
+  console.log(`MediCare backend running on port ${PORT}`);
 });
