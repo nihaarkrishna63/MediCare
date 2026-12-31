@@ -1,0 +1,18 @@
+node_modules/
+dist/
+.env
+.env.*
+*.pem
+*.key
+*serviceAccount*.json
+*service-account*.json
+*firebase-adminsdk*.json
+credentials.json
+data/
+floci-data/
+*.zip
+frontend/src/App copy*
+backend/seed.js
+backend/seedaccounts.js
+backend/seedadmin.js
+backend/checkusers.js
