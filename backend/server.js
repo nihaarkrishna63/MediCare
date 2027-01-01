@@ -7,7 +7,7 @@ const cors = require("cors");
 const db = require("./database");
 const bcrypt = require("bcryptjs");
 const authRoutes = require("./auth");
-const verifyToken = require("./authMiddleware");
+const verifyToken = require("./authmiddleware");
 
 const app = express();
 

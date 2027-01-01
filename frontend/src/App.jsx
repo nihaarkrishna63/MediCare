@@ -2,7 +2,7 @@ import React, { useCallback, useEffect, useRef, useState } from "react";
 import "./App.css";
 
 // MediCare — Stage 19. Existing Express / Firestore API contract is unchanged.
-const API_URL = "http://localhost:5000/api";
+const API_URL = (import.meta.env.VITE_API_URL || "http://localhost:5000/api").replace(/\/$/, "");
 const TOKEN_KEY = "medicareToken";
 const STATUSES = ["Pending", "Confirmed", "Completed", "Cancelled"];
 const EMPTY_DOCTOR = { name: "", specialty: "", experience: "", availableTime: "" };
